@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.cache/
+
+# Playwright browsers
+*/ms-playwright/
+
+# Logs
+submission-log.json
+
+.DS_Store

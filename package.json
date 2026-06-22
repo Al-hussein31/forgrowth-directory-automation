@@ -1,0 +1,25 @@
+{
+  "name": "forgrowth-directory-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Al-hussein31/forgrowth-directory-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Al-hussein31/forgrowth-directory-automation/issues"
+  },
+  "homepage": "https://github.com/Al-hussein31/forgrowth-directory-automation#readme",
+  "dependencies": {
+    "crawlee": "^3.17.0",
+    "playwright": "^1.61.0"
+  }
+}
